@@ -1,13 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rohilla & Associates</title> 
-    <link rel="stylesheet" href="style.css">
-</head> 
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rohilla & Associates</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f5f5f5;
+color:#222;
+}
+header{
+background:#111;
+color:#fff;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+header h1{
+margin:0;
+font-size:30px;
+}
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:20px;
+}
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+.hero h2{
+font-size:60px;
+margin-bottom:20px;
+}
+.hero p{
+font-size:22px;
+}
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#c89b3c;
+color:white;
+text-decoration:none;
+border-radius:5px;
+margin-top:20px;
+}
+</style>
+
+</head>
+
 <body>
-    <h1>Welcome to Rohilla & Associates</h1>
-    <p>Professional Architectural Design Studio</p>
+
+<header>
+<h1>Rohilla & Associates</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h2>Designing Your Dream Spaces</h2>
+
+<p>Professional Architecture & Interior Design</p>
+
+<a class="btn" href="#contact">Contact Us</a>
+
+</div>
+
+</section> 
+<section id="about" style="padding:80px 10%;background:#fff;">
+<h2 style="text-align:center;font-size:40px;">About Us</h2>
+<p style="text-align:center;max-width:900px;margin:auto;font-size:18px;line-height:1.8;">
+Rohilla & Associates is a professional architecture and interior design firm led by
+<strong>Architect Punit Rohilla</strong>. We specialize in modern homes, commercial buildings,
+interior design, planning, 3D elevation and turnkey construction solutions.
+</p>
+</section>
+
+<section id="services" style="padding:80px 10%;background:#f5f5f5;">
+<h2 style="text-align:center;font-size:40px;">Our Services</h2>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-top:40px;">
+
+<div style="background:white;padding:30px;border-radius:10px;">
+<h3>Architecture</h3>
+<p>Modern residential and commercial building design.</p>
+</div>
+
+<div style="background:white;padding:30px;border-radius:10px;">
+<h3>Interior Design</h3>
+<p>Luxury interiors for homes, offices and showrooms.</p>
+</div>
+
+<div style="background:white;padding:30px;border-radius:10px;">
+<h3>3D Elevation</h3>
+<p>Photorealistic exterior and interior 3D visualization.</p>
+</div>
+
+<div style="background:white;padding:30px;border-radius:10px;">
+<h3>Planning</h3>
+<p>2D floor plans, maps and construction drawings.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact" style="padding:80px 10%;background:#111;color:white;text-align:center;">
+<h2>Contact Us</h2>
+
+<p><strong>Architect Punit Rohilla</strong></p>
+
+<p>📞 8950055116</p>
+
+<p>📧 prohilla391@gmail.com</p>
+
+<p>📍 Ujha Gate, New TDI Road, Panipat</p>
+
+<p>
+<a href="https://wa.me/918950055116"
+style="background:#25D366;color:white;padding:15px 30px;text-decoration:none;border-radius:6px;">
+WhatsApp Now
+</a>
+</p>
+
+</section>
+
+<footer style="background:black;color:white;text-align:center;padding:20px;">
+© 2026 Rohilla & Associates. All Rights Reserved.
+</footer>
+
 </body>
 </html>
